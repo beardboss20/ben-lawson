@@ -44,8 +44,8 @@ if photo:
     m = Image.new('L', (360, 360), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, 359, 359), 48, fill=255)
     og.paste(pw, (80, 135), m); x0 = 500
 d.text((x0, 150), 'Ben Lawson', font=font(92), fill=(255, 255, 255))
-d.text((x0, 270), 'People Capability, L&D,', font=font(40, False), fill=LIGHT)
-d.text((x0, 322), 'and AI Enablement', font=font(40, False), fill=LIGHT)
+d.text((x0, 270), 'People Capability and', font=font(40, False), fill=LIGHT)
+d.text((x0, 322), 'Talent Development', font=font(40, False), fill=LIGHT)
 pill = 'Paste a job. Get YES or NOT YET.'; pf = font(28); tw = d.textlength(pill, font=pf)
 d.rounded_rectangle((x0, 420, x0 + tw + 56, 484), 32, fill=(255, 255, 255))
 d.text((x0 + 28, 432), pill, font=pf, fill=BRAND)

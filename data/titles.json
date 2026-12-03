@@ -66,7 +66,8 @@
       "name": "Learning Technology or Product Owner",
       "aliases": ["learning technology specialist", "learning technologist", "learning systems specialist", "learning product owner", "product owner learning", "lms product owner", "learning technology manager", "learning platform owner", "hr technology specialist", "hr product owner", "hr systems analyst", "learning systems analyst", "product owner"],
       "core": ["product-owner", "lms-platforms", "lms-admin", "change-management", "learning-ops", "hr-systems", "program-management", "cross-functional"],
-      "gaps": []
+      "gaps": [],
+      "note": "Ben's title at Bank of the West was Product Owner, Learning & Development, and he led Panopto from vendor selection through training and served on the BMO merger project team. He did not lead Workday Learning rollouts."
     },
     {
       "id": "learning-ops-specialist",

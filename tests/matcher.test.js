@@ -79,7 +79,7 @@ yes('seven plus years');
 yes('L&D Specialist');            // fully covered title
 yes('AI workshops');              // skill, not the AI Enablement Lead title
 yes('instructional design');
-no('8+ years HR', /8\+ years.*7\+ years/);   // tricky: years above 7+
+no('8+ years HR', /8\+ years.*seven plus years/);   // tricky: years above seven plus
 no('10 years of L&D', /10\+ years/);
 yes('LMS admin');                 // confirmed by Ben
 yes('LMS administrator');
@@ -125,6 +125,34 @@ test('LMS admin with years but no stated years is NOT YET, with the honest note'
 });
 test('HRIS administration is a NOT YET even though HRIS matches', () => {
   assert.equal(one('HRIS administration').verdict, 'no');
+});
+test('Workday Learning is YES; leading a Workday Learning rollout is NOT YET', () => {
+  const yes = one('Workday Learning');
+  assert.equal(yes.verdict, 'yes');
+  const caveat = yes.evidence.map((e) => e.caveat).filter(Boolean).join(' ');
+  assert.match(caveat, /did not lead Workday Learning rollouts/);
+  for (const q of ['Workday Learning rollout', 'Workday rollout', 'enterprise learning platform rollout']) {
+    const r = one(q);
+    assert.equal(r.verdict, 'no', q + ' -> ' + r.note);
+    assert.equal(r.headline, 'NOT YET');
+    assert.match(r.note, /did not lead Workday Learning rollouts/);
+  }
+});
+test('Jira is NOT YET; Agile, user stories, and Kanban stay YES', () => {
+  const r = one('Jira');
+  assert.equal(r.verdict, 'no');
+  assert.equal(r.headline, 'NOT YET');
+  assert.match(r.note, /Jira isn't listed on Ben's resume/);
+  assert.equal(one('Agile').verdict, 'yes');
+  assert.equal(one('user stories').verdict, 'yes');
+  assert.equal(one('Kanban').verdict, 'yes');
+});
+test('Medallia, Panopto, and vendor management are YES from the resume', () => {
+  for (const q of ['Medallia', 'Panopto', 'vendor management']) {
+    const r = one(q);
+    assert.equal(r.verdict, 'yes', q + ' -> ' + r.note);
+    assert.ok(r.evidence.some((e) => e.source === 'resume'), q);
+  }
 });
 test('summary line counts matches', () => {
   const r = m.check('HRIS, L&D, SQL, 8+ years HR, change management, LMS admin, Power BI, AI enablement');
@@ -298,12 +326,12 @@ test('turnover and retention stay YES, but predictive modeling phrases are NOT Y
   assert.ok(!/entire org|company-wide|org-wide/.test(gap.note));
 });
 
-test('Gemini Enterprise is YES with department-scoped confirmed evidence, not an org-wide claim', () => {
+test('Gemini Enterprise is YES with department-scoped resume evidence, not an org-wide claim', () => {
   for (const q of ['Gemini Enterprise', 'Gemini Enterprise rollout']) {
     const r = one(q);
     assert.equal(r.verdict, 'yes', q);
     assert.ok(r.matchedSkills.includes('ai-enablement'), q + ' -> ' + r.matchedSkills);
-    assert.ok(r.evidence.some((e) => e.source === 'confirmed' && e.text === 'Gemini Ambassador at Airbus, helping roll out Gemini Enterprise in his department and team, including a hands-on workshop.'), q);
+    assert.ok(r.evidence.some((e) => e.source === 'resume' && /help the department adopt Gemini Enterprise/.test(e.text)), q);
     assert.ok(!r.evidence.some((e) => /entire org|company-wide|org-wide|whole (company|organization|org)/i.test(e.text)), q);
   }
   const skill = data.skills.skills.find((s) => s.id === 'ai-enablement');
@@ -334,7 +362,7 @@ test('plain analytics is people analytics YES, with Power BI and survey evidence
     assert.ok(r.matchedSkills.includes('people-analytics'), q + ' -> ' + r.matchedSkills);
   }
   const r = one('analytics');
-  assert.ok(r.evidence.some((e) => /People Analytics & Retention Insights/.test(e.text) || /retention reporting/.test(e.text) || /Power BI retention dashboards/.test(e.text)));
+  assert.ok(r.evidence.some((e) => /Employee Listening & Retention Insights/.test(e.text) || /Power BI retention dashboards/.test(e.text) || /branch-manager training/.test(e.text)));
   const da = one('data analysis');
   assert.equal(da.verdict, 'yes');
   assert.ok(da.matchedSkills.includes('people-analytics'), 'data analysis -> ' + da.matchedSkills);

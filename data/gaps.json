@@ -5,7 +5,13 @@
       "id": "hris-admin",
       "name": "HRIS administration",
       "synonyms": ["hris admin", "hris administrator", "hris administration", "hris analyst", "hris manager", "workday hcm", "workday admin", "workday administrator", "workday administration", "workday configuration", "successfactors", "adp", "ukg", "paycom", "paylocity", "bamboohr", "dayforce", "oracle hcm", "peoplesoft", "hr systems administration", "hris implementation"],
-      "note": "Ben administers Workday Learning and Cornerstone (the LMS side), but he hasn't claimed core HRIS or HCM administration or configuration."
+      "note": "Ben's resume lists Workday Learning and Cornerstone as tools, and he has confirmed hands-on learning-platform work (course uploads, enrollments, and reporting), but he hasn't claimed core HRIS or HCM administration or configuration."
+    },
+    {
+      "id": "workday-learning-rollout",
+      "name": "Leading Workday Learning or enterprise LMS rollouts",
+      "synonyms": ["workday learning rollout", "workday learning rollouts", "workday rollout", "workday rollouts", "enterprise learning platform rollout", "enterprise learning platform rollouts", "lms rollout", "lms rollouts", "learning platform rollout", "learning platform rollouts", "workday learning implementation", "workday implementation"],
+      "note": "Ben did not lead Workday Learning rollouts. Workday Learning and Cornerstone are listed as tools on his resume."
     },
     {
       "id": "recruiting",
@@ -35,7 +41,7 @@
       "id": "people-management",
       "name": "Managing direct reports",
       "synonyms": ["people management", "direct reports", "direct report", "manage a team", "managing a team", "team management", "people manager", "people leader", "managing managers", "supervise", "supervising", "supervisory experience", "management experience", "manager experience", "lead a team of", "hiring and managing", "managing people", "staff management", "line management"],
-      "note": "Ben led a team of 4 as an ERG geo chair and project manages cross-functional teams, but he hasn't listed formal direct reports."
+      "note": "Ben coordinated a volunteer team of 4 as an ERG geo chair and project manages cross-functional work, but he hasn't listed formal direct reports."
     },
     {
       "id": "hr-certs",
@@ -54,6 +60,12 @@
       "name": "SQL, Python, or Tableau",
       "synonyms": ["sql", "python", "tableau", "looker", "snowflake", "r programming", "sas", "spss", "data science", "machine learning", "etl", "data warehouse", "data engineering", "coding", "programming", "javascript"],
       "note": "Ben builds AI workflows (Gemini, Apps Script, Power Automate) and works in Power BI and Excel, but SQL, Python, and Tableau aren't on his resume."
+    },
+    {
+      "id": "jira",
+      "name": "Jira",
+      "synonyms": ["jira", "atlassian jira", "jira tickets", "jira ticketing"],
+      "note": "Jira isn't listed on Ben's resume. He works in Agile ways of working (user stories, Kanban)."
     },
     {
       "id": "statistics",
@@ -77,7 +89,7 @@
       "id": "dei",
       "name": "DEI program ownership",
       "synonyms": ["dei", "deib", "diversity", "equity", "inclusion", "diversity and inclusion", "diversity equity and inclusion", "dei program", "dei strategy", "inclusion and belonging", "belonging"],
-      "note": "Ben led an employee resource group, but his resume doesn't claim DEI program or strategy ownership."
+      "note": "Ben served as geo chair of an employee resource group, but his resume doesn't claim DEI program or strategy ownership."
     },
     {
       "id": "ai-governance",
@@ -89,7 +101,7 @@
       "id": "change-certs",
       "name": "Prosci or ADKAR certification",
       "synonyms": ["prosci", "adkar", "prosci certified", "change management certification", "kotter"],
-      "note": "Ben has change management experience (adoption work through the BMO acquisition integration), but no Prosci or other change certification is listed."
+      "note": "Ben has change management experience (department adoption of Gemini Enterprise, and merger project-team work), but no Prosci or other change certification is listed."
     },
     {
       "id": "authoring-other",

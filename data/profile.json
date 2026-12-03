@@ -1,9 +1,9 @@
 {
   "name": "Ben Lawson",
   "fullName": "Benjamin Lawson, MBA",
-  "tagline": "People Capability, L&D, and AI Enablement",
+  "tagline": "People Capability and Talent Development",
   "location": "Omaha area (Fremont, NE)",
-  "summary": "I'm an L&D and HR AI enablement professional (Airbus, xAI, Bank of the West) who designs learning programs and puts generative AI into HR workflows. I'm an instructional designer and facilitator across enterprise and startup settings, with an MBA.",
+  "summary": "I'm an L&D professional who designs, facilitates, and measures learning programs. I've project managed and owned programs such as a leadership program for 28 leaders at Airbus and an exit survey program for about 5,000 employees at Bank of the West, and I have an MBA.",
   "contact": {
     "email": "benhlawson@gmail.com",
     "linkedin": "https://www.linkedin.com/in/benhlawson"
@@ -12,22 +12,22 @@
     {
       "stat": "xAI",
       "label": "Trained and evaluated Grok",
-      "details": "Trained and evaluated Grok, reviewed other trainers' work, and set guidelines on special projects."
+      "details": "Trained and evaluated Grok, reviewed other trainers' work, and wrote special-project guidelines and documentation."
     },
     {
       "stat": "25%",
       "label": "Turnover drop from exit data",
-      "details": "Ran the exit survey program for about 5,000 employees. The findings shaped new manager training, which helped drive a 25% drop in branch turnover."
+      "details": "Owned the exit survey program for about 5,000 employees. The findings shaped branch-manager training, which helped drive a 25% drop in branch turnover."
     },
     {
       "stat": "28 leaders",
-      "label": "Leaders upskilled",
-      "details": "Project managed a leadership development program at Airbus that upskilled 28 leaders."
+      "label": "Leaders passed the course",
+      "details": "Project managed a leadership development program at Airbus for 28 leaders, all of whom passed the course."
     },
     {
       "stat": "200+",
       "label": "ERG members served",
-      "details": "Geo chair of the Omaha Aspire ERG, leading a team of 4 serving 200+ members."
+      "details": "Geo chair of the Omaha Aspire ERG, coordinating a volunteer team of 4 serving 200+ members."
     }
   ],
   "experience": [
@@ -36,43 +36,25 @@
       "title": "Employee Development Initiatives Specialist",
       "badge": "Gemini Ambassador and HR AI Ambassador",
       "dates": "March 2026 – Present",
-      "bullets": [
-        "Built multiple AI workflows (Gemini, Apps Script) as HR AI Ambassador automating HR processes, including one that cut manual effort by about 95%. Developing a hands-on workshop to help HR leaders build their own AI workflows.",
-        "Defined Airbus's US learning operations framework as part of a three-person SME team, setting standards for learning intake, needs assessment, assignment governance, annual calendars, and SCORM content structure.",
-        "Project managed a leadership development program, coordinating cross-functional teams and external facilitators to upskill 28 leaders.",
-        "Designed and facilitated programs and workshops on AI enablement and upskilling, mentorship, and presentation skills, for groups of 3 to 60."
-      ]
+      "bullets": ["Project managed a leadership development program for 28 leaders, all of whom passed the course, aligning cross-functional partners and external facilitators without formal authority over either.", "Designed and facilitated workshops for groups of 3 to 60 on AI enablement, mentorship, and presentation skills, partnered on mentorship newsletters, mentor matches, and AI workshops, and mentored leaders on presentations for large groups.", "Defined Airbus's US learning operations framework as part of a three-person SME team, setting standards for learning intake, needs assessment, assignment governance, annual calendars, and SCORM content structure.", "Built a Gemini and Apps Script workflow for program endorsements and nominations that one leader reported cut their time on it by about 95%. As Gemini Ambassador and HR AI Ambassador, help the department adopt Gemini Enterprise and run hands-on workshops for HR leaders on building their own workflows."]
     },
     {
       "org": "xAI",
       "title": "AI Tutor / Quality & Evaluation Specialist",
       "dates": "August 2024 – November 2025",
-      "bullets": [
-        "Trained and evaluated Grok, xAI's large language model, across 21,000+ multimodal tasks for executive-visible projects, achieving 98% alignment and converting findings into process improvements.",
-        "Reviewed and assessed other trainers' work as an informal senior reviewer, and was selected for special projects, establishing project guidelines and documentation."
-      ]
+      "bullets": ["Trained and evaluated Grok, xAI's large language model, across 21,000+ multimodal tasks for executive-visible projects, achieving 98% alignment and converting findings into process improvements.", "Reviewed other trainers' work as an informal senior reviewer and wrote special-project guidelines and documentation."]
     },
     {
       "org": "Bank of the West (acquired by BMO)",
-      "title": "Product Owner, Learning & Development / Release Specialist",
+      "title": "Product Owner, Learning & Development",
       "dates": "January 2018 – August 2024",
-      "bullets": [
-        "Owned the exit survey program for about 5,000 employees, from survey design and vendor platform to retention reporting for HR leadership. Built the retention dashboards in Power BI.",
-        "Partnered with Employee Relations and with Employee Experience and L&D leaders to turn findings into new manager training, which contributed to a 25% reduction in branch turnover.",
-        "Designed, produced, and facilitated 20+ virtual and in-person learning programs on leadership, compliance, mentorship, communications, and environmental impact. Built content in Articulate and delivered it over Zoom, Webex, and Teams, with consistently high participant feedback.",
-        "Served as Product Owner for enterprise learning platform rollouts, including Workday Learning, driving change management and user adoption through the BMO acquisition integration.",
-        "Geo chair, Omaha Aspire ERG: led a team of 4 serving 200+ active members.",
-        "Began in BSA/AML at the bank before moving into HR."
-      ]
+      "bullets": ["Owned the exit survey program for about 5,000 employees, covering survey design, Medallia vendor management, and Power BI retention dashboards (stood up in about three months, 30-35% response). Presented findings to the Director of HR and partnered with L&D leaders on branch-manager training, contributing to a 25% reduction in branch turnover.", "Designed, built in Articulate, and facilitated 20+ virtual and in-person programs on leadership, compliance, mentorship, communications, and environmental impact, with consistently high participant feedback.", "Opened video and employee-created learning to 5,000 employees, leading Panopto with a team of about five from vendor selection through training, and prepared knowledge articles and HR- and legal-approved policies for the next leaders.", "Served on the Bank of the West to BMO merger project team, migrating employee, HR, and learning data and meeting weekly with the Head of Talent and Compensation, who led the integration. As a team, planned coverage for departures, course migration, and policy writing.", "Geo chair, Omaha Aspire ERG: coordinated a volunteer team of 4 serving 200+ active members.", "Began in BSA/AML at the bank before moving into HR."]
     },
     {
       "org": "Earlier career",
       "title": "Fraud and Risk Analyst at PayPal, and bank teller",
       "dates": "Before HR",
-      "bullets": [
-        "Fraud and Risk analyst at PayPal, including OFAC sanctions work.",
-        "Bank teller."
-      ]
+      "bullets": ["Fraud and Risk analyst at PayPal, including OFAC sanctions work.", "Bank teller."]
     }
   ],
   "education": [
@@ -86,17 +68,12 @@
     },
     {
       "name": "Project Management for Learning Professionals",
-      "org": "ATD Certified"
+      "org": "ATD certificate"
     },
     {
       "name": "Evaluating Learning Impact for HR Professionals",
-      "org": "ATD Certified"
+      "org": "ATD certificate"
     }
   ],
-  "examples": [
-    "L&D Specialist, HRIS, Change management, Power BI",
-    "AI enablement, Workflow automation, Generative AI, Facilitation",
-    "Exit surveys, HR analytics, Power BI, Change management",
-    "Instructional design, Articulate, Needs assessment"
-  ]
+  "examples": ["L&D Specialist, HRIS, Change management, Power BI", "AI enablement, Workflow automation, Generative AI, Facilitation", "Exit surveys, HR analytics, Power BI, Change management", "Instructional design, Articulate, Needs assessment"]
 }

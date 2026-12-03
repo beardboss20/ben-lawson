@@ -29,7 +29,7 @@ test('inlined data matches data/*.json (build is up to date)', () => {
 test('hero: no subtitle repeating the name, tagline and email under the name, no email under the CTAs', () => {
   assert.ok(!/Benjamin Lawson, MBA/.test(html.split('<main>')[0]));
   const hero = html.split('<main>')[0];
-  assert.match(hero, /<h1>Ben Lawson<\/h1>\s*<p class="subtitle">People Capability, L&amp;D, and AI Enablement<\/p>\s*<p class="contact-line"><a href="mailto:benhlawson@gmail.com">benhlawson@gmail.com<\/a>/);
+  assert.match(hero, /<h1>Ben Lawson<\/h1>\s*<p class="subtitle">People Capability and Talent Development<\/p>\s*<p class="contact-line"><a href="mailto:benhlawson@gmail.com">benhlawson@gmail.com<\/a>/);
   assert.ok(!/class="email-line"/.test(html));
   assert.match(hero, /Omaha area \(Fremont, NE\)/);
   assert.match(hero, /id="request-resume-btn"/);
@@ -141,7 +141,7 @@ test('hero stat boxes: the four credentials, no 7+ years box, honest framing, to
   assert.deepEqual(stats.map((s) => [s.value, s.label]), [
     ['xAI', 'Trained and evaluated Grok'],
     ['25%', 'Turnover drop from exit data'],
-    ['28 leaders', 'Leaders upskilled'],
+    ['28 leaders', 'Leaders passed the course'],
     ['200+', 'ERG members served'],
   ]);
   for (const s of stats) assert.ok(s.label.split(' ').length <= 5, s.label + ' stays short');
@@ -153,16 +153,16 @@ test('hero stat boxes: the four credentials, no 7+ years box, honest framing, to
   assert.match(tips[1], /about 5,000 employees/);
   assert.match(tips[1], /helped drive a 25% drop in branch turnover/);
   assert.ok(!/cut turnover|cut branch turnover|reduced turnover by 25/i.test(hero));
-  assert.match(tips[2], /^Project managed a leadership development program at Airbus that upskilled 28 leaders\.$/);
+  assert.match(tips[2], /^Project managed a leadership development program at Airbus for 28 leaders, all of whom passed the course\.$/);
   assert.ok(!/designed|ran a/i.test(tips[2] + stats[2].label), 'box 3 must not claim designed/ran');
   assert.ok(!/Agile|Leadership Development Program/.test(hero));
-  assert.match(tips[3], /Geo chair of the Omaha Aspire ERG, leading a team of 4 serving 200\+ members/);
+  assert.match(tips[3], /Geo chair of the Omaha Aspire ERG, coordinating a volunteer team of 4 serving 200\+ members/);
 });
 
 test('resume v5: the Airbus programs bullet no longer claims a count of 7', () => {
   const all = html + JSON.stringify(read5());
   assert.ok(!/facilitated 7 programs/.test(all));
-  assert.match(html, /Designed and facilitated programs and workshops on AI enablement and upskilling, mentorship, and presentation skills, for groups of 3 to 60\./);
+  assert.match(html, /Designed and facilitated workshops for groups of 3 to 60 on AI enablement, mentorship, and presentation skills, partnered on mentorship newsletters, mentor matches, and AI workshops, and mentored leaders on presentations for large groups\./);
 });
 function read5() { return ['skills', 'titles', 'gaps', 'profile'].map((n) => JSON.parse(fs.readFileSync(path.join(root, 'data', n + '.json'), 'utf8'))); }
 
@@ -195,7 +195,7 @@ test('timeline: circles and line share one x variable; line starts and ends at c
 });
 
 test('Airbus leadership bullet: past tense everywhere (deliberate, Ben-approved difference from the resume PDF)', () => {
-  const bullet = 'Project managed a leadership development program, coordinating cross-functional teams and external facilitators to upskill 28 leaders.';
+  const bullet = 'Project managed a leadership development program for 28 leaders, all of whom passed the course, aligning cross-functional partners and external facilitators without formal authority over either.';
   assert.ok(html.includes(bullet));
   const blob = ['skills', 'profile'].map((n) => fs.readFileSync(path.join(root, 'data', n + '.json'), 'utf8')).join('\n');
   assert.ok(!/Project manage a leadership/.test(html + blob), 'no stale present-tense copy');
